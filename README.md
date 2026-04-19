@@ -321,6 +321,7 @@ pip install -r requirements.txt
 - Go Effective Style: https://golang.org/doc/effective_go
 - Standard Library: https://pkg.go.dev/std
 - Go Community: https://golang.org/community
+- Tech with Tim (some concepts inspired by his Golang tutorial): https://www.youtube.com/watch?v=V-lI7AmusGs&t=2s
 
 ---
 
